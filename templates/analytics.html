@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Analytics | SentinelOps{% endblock %}
+{% block page_id %}analytics{% endblock %}
+{% block content %}
+<section class="page-header">
+  <div>
+    <h2>Analytics</h2>
+    <p class="subtitle">Interactive trend views for CPU usage and alert distribution.</p>
+  </div>
+</section>
+
+<section class="chart-grid">
+  <div class="panel">
+    <div class="panel-heading">
+      <h3>CPU Usage Over Time</h3>
+      <span>System performance</span>
+    </div>
+    <canvas id="analyticsCpuChart"></canvas>
+  </div>
+  <div class="panel">
+    <div class="panel-heading">
+      <h3>Alert Severity Distribution</h3>
+      <span>Frequency breakdown</span>
+    </div>
+    <canvas id="analyticsAlertChart"></canvas>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-heading">
+    <h3>Top Event Sources</h3>
+    <span>Most active log producers</span>
+  </div>
+  <div id="top-sources-panel" class="status-list"></div>
+</section>
+{% endblock %}

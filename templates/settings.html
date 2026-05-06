@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Settings | SentinelOps{% endblock %}
+{% block page_id %}settings{% endblock %}
+{% block content %}
+<section class="page-header">
+  <div>
+    <h2>Settings</h2>
+    <p class="subtitle">Tune thresholds for CPU, memory, and failed login alerts.</p>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-heading">
+    <h3>Threshold Configuration</h3>
+    <span>Stored in JSON</span>
+  </div>
+  <form id="settings-form" class="settings-form">
+    <label>CPU Warning Threshold
+      <input name="cpu_medium_threshold" type="number" value="{{ settings.cpu_medium_threshold }}">
+    </label>
+    <label>CPU High Threshold
+      <input name="cpu_high_threshold" type="number" value="{{ settings.cpu_high_threshold }}">
+    </label>
+    <label>Memory Warning Threshold
+      <input name="memory_medium_threshold" type="number" value="{{ settings.memory_medium_threshold }}">
+    </label>
+    <label>Memory High Threshold
+      <input name="memory_high_threshold" type="number" value="{{ settings.memory_high_threshold }}">
+    </label>
+    <label>Memory Spike Delta
+      <input name="memory_spike_delta" type="number" value="{{ settings.memory_spike_delta }}">
+    </label>
+    <label>Failed Login Threshold
+      <input name="failed_login_threshold" type="number" value="{{ settings.failed_login_threshold }}">
+    </label>
+    <label>Failed Login Window (seconds)
+      <input name="failed_login_window_seconds" type="number" value="{{ settings.failed_login_window_seconds }}">
+    </label>
+    <button type="submit" class="primary-btn">Save Settings</button>
+  </form>
+  <div id="settings-status" class="helper-text"></div>
+</section>
+{% endblock %}

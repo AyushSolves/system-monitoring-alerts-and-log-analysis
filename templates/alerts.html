@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Alerts | SentinelOps{% endblock %}
+{% block page_id %}alerts{% endblock %}
+{% block content %}
+<section class="page-header">
+  <div>
+    <h2>Alerts</h2>
+    <p class="subtitle">Central alert stream with severity-based prioritization.</p>
+  </div>
+</section>
+
+<section class="stats-grid">
+  <div class="metric-card">
+    <h3>LOW</h3>
+    <p id="low-count" class="metric-value">0</p>
+  </div>
+  <div class="metric-card">
+    <h3>MEDIUM</h3>
+    <p id="medium-count" class="metric-value">0</p>
+  </div>
+  <div class="metric-card">
+    <h3>HIGH</h3>
+    <p id="high-count" class="metric-value">0</p>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-heading">
+    <h3>Alert Feed</h3>
+    <span>High severity highlighted in red</span>
+  </div>
+  <div id="alerts-feed" class="scroll-panel"></div>
+</section>
+{% endblock %}

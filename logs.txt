@@ -1,0 +1,6 @@
+2026-04-13T09:00:00 - INFO - User admin logged in successfully
+2026-04-13T09:00:15 - WARNING - Failed login attempt for user root
+2026-04-13T09:00:25 - WARNING - Failed login attempt for user root
+2026-04-13T09:00:35 - ERROR - Failed login attempt for user root
+2026-04-13T09:01:00 - ERROR - Database connection error detected
+2026-04-13T09:01:20 - WARNING - Unauthorized API access denied for IP 192.168.1.50

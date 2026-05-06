@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SentinelOps | Landing Page</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="landing-body">
+  <div class="landing-shell">
+    <header class="landing-topbar">
+      <div>
+        <p class="eyebrow">Student Security Platform</p>
+        <h1 class="brand-title">SentinelOps</h1>
+      </div>
+      <nav class="landing-nav">
+        <a href="{{ url_for('about_page') }}">About</a>
+        <a href="{{ url_for('login') }}" class="primary-link">Login</a>
+      </nav>
+    </header>
+
+    <section class="landing-hero-panel">
+      <div class="landing-copy">
+        <p class="eyebrow">Security Information and Event Management</p>
+        <h2>Monitor system activity and review security events from one unified web application.</h2>
+        <p class="subtitle">SentinelOps provides a single interface for viewing operational status, reviewing alert activity, and navigating core monitoring pages.</p>
+        <div class="hero-actions">
+          <a href="{{ url_for('login') }}" class="primary-btn hero-button">Open Application</a>
+          <a href="{{ url_for('about_page') }}" class="secondary-link">Read Overview</a>
+        </div>
+        <div class="hero-pills">
+          <span>Monitoring Dashboard</span>
+          <span>Alert Review</span>
+          <span>Analytics</span>
+          <span>Configuration</span>
+        </div>
+      </div>
+      <div class="landing-summary panel">
+        <div class="panel-heading">
+          <h3>Main Areas</h3>
+          <span>Application scope</span>
+        </div>
+        <div class="status-list">
+          <div class="status-row"><span>Dashboard</span><strong>Overview</strong></div>
+          <div class="status-row"><span>Logs</span><strong>Activity Review</strong></div>
+          <div class="status-row"><span>Alerts</span><strong>Incident Visibility</strong></div>
+          <div class="status-row"><span>Analytics</span><strong>Trend Monitoring</strong></div>
+          <div class="status-row"><span>Settings</span><strong>Configuration</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-grid">
+      <article class="panel">
+        <div class="panel-heading">
+          <h3>Platform Purpose</h3>
+          <span>General description</span>
+        </div>
+        <div class="about-list">
+          <p>Provides a centralized interface for security monitoring and operational awareness.</p>
+          <p>Supports alert visibility, event review, and dashboard-driven observation.</p>
+          <p>Presents monitoring information in a structured multi-page application.</p>
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-heading">
+          <h3>Included Pages</h3>
+          <span>User navigation</span>
+        </div>
+        <div class="status-list">
+          <div class="status-row"><span>Login</span><strong>Access Control</strong></div>
+          <div class="status-row"><span>Dashboard</span><strong>Overview</strong></div>
+          <div class="status-row"><span>Logs</span><strong>Event Review</strong></div>
+          <div class="status-row"><span>Alerts</span><strong>Severity Review</strong></div>
+          <div class="status-row"><span>Analytics</span><strong>Charts</strong></div>
+          <div class="status-row"><span>Settings</span><strong>Configuration</strong></div>
+        </div>
+      </article>
+    </section>
+  </div>
+</body>
+</html>

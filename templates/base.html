@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}SentinelOps{% endblock %}</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body data-page="{% block page_id %}app{% endblock %}">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div>
+        <p class="eyebrow">Security Platform</p>
+        <h1 class="brand-title">SentinelOps</h1>
+      </div>
+      <nav class="nav-links">
+        <a href="{{ url_for('dashboard_page') }}" class="{% if request.endpoint == 'dashboard_page' %}active{% endif %}">Dashboard</a>
+        <a href="{{ url_for('logs_page') }}" class="{% if request.endpoint == 'logs_page' %}active{% endif %}">Logs</a>
+        <a href="{{ url_for('alerts_page') }}" class="{% if request.endpoint == 'alerts_page' %}active{% endif %}">Alerts</a>
+        <a href="{{ url_for('analytics_page') }}" class="{% if request.endpoint == 'analytics_page' %}active{% endif %}">Analytics</a>
+        <a href="{{ url_for('settings_page') }}" class="{% if request.endpoint == 'settings_page' %}active{% endif %}">Settings</a>
+        <a href="{{ url_for('about_page') }}" class="{% if request.endpoint == 'about_page' %}active{% endif %}">About</a>
+        <a href="{{ url_for('logout') }}">Logout</a>
+      </nav>
+      <div class="sidebar-footer">
+        <p class="helper-text">Signed in as <strong>{{ user or "guest" }}</strong></p>
+        <button id="theme-toggle" class="theme-toggle" type="button">Toggle Theme</button>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <div class="profile-pill">{{ user or "Guest" }}</div>
+      </header>
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

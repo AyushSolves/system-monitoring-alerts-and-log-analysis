@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Logs | SentinelOps{% endblock %}
+{% block page_id %}logs{% endblock %}
+{% block content %}
+<section class="page-header">
+  <div>
+    <h2>Logs</h2>
+    <p class="subtitle">Searchable, filterable view of all collected system and application events.</p>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="filter-grid">
+    <label>Search
+      <input id="log-search" type="text" placeholder="Search log messages">
+    </label>
+    <label>Source
+      <select id="log-source-filter">
+        <option value="all">All</option>
+        <option value="application">Application</option>
+        <option value="system">System</option>
+      </select>
+    </label>
+    <label>Type
+      <select id="log-type-filter">
+        <option value="all">All</option>
+        <option value="info">Info</option>
+        <option value="warning">Warning</option>
+        <option value="error">Error</option>
+        <option value="metric">Metric</option>
+      </select>
+    </label>
+    <label>Sort
+      <select id="log-sort">
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+        <option value="source">Source</option>
+      </select>
+    </label>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-heading">
+    <h3>Collected Logs</h3>
+    <span id="log-count">0 entries</span>
+  </div>
+  <div id="logs-table" class="table-shell"></div>
+</section>
+{% endblock %}

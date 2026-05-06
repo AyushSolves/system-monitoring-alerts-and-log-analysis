@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+{% block title %}Dashboard | SentinelOps{% endblock %}
+{% block page_id %}dashboard{% endblock %}
+{% block content %}
+<section class="page-header">
+  <div>
+    <h2>Dashboard Overview</h2>
+    <p class="subtitle">Real-time system monitoring with unified threat visibility.</p>
+  </div>
+  <div class="status-card">
+    <span class="status-dot"></span>
+    <span id="last-updated">Waiting for refresh...</span>
+  </div>
+</section>
+
+<section class="stats-grid">
+  <div class="metric-card">
+    <h3>CPU Usage</h3>
+    <p id="cpu-value" class="metric-value">0%</p>
+    <span class="metric-caption">Live host utilization</span>
+  </div>
+  <div class="metric-card">
+    <h3>Memory Usage</h3>
+    <p id="memory-value" class="metric-value">0%</p>
+    <span class="metric-caption">Current memory pressure</span>
+  </div>
+  <div class="metric-card">
+    <h3>Active Alerts</h3>
+    <p id="alert-count" class="metric-value">0</p>
+    <span class="metric-caption">Open detections in storage</span>
+  </div>
+  <div class="metric-card">
+    <h3>Top Source</h3>
+    <p id="top-source" class="metric-value">-</p>
+    <span id="top-source-count" class="metric-caption">No events yet</span>
+  </div>
+</section>
+
+<section class="chart-grid">
+  <div class="panel dashboard-chart-panel">
+    <div class="panel-heading">
+      <h3>CPU Trend</h3>
+      <span>Auto-refresh every 2 seconds</span>
+    </div>
+    <div id="cpu-chart-fallback" class="chart-fallback hidden">Chart unavailable. Live metrics still update.</div>
+    <canvas id="cpuChart"></canvas>
+  </div>
+  <div class="panel dashboard-chart-panel">
+    <div class="panel-heading">
+      <h3>Alert Frequency</h3>
+      <span>Low / Medium / High</span>
+    </div>
+    <div id="alert-chart-fallback" class="chart-fallback hidden">Chart unavailable. Alert totals still update.</div>
+    <canvas id="alertChart"></canvas>
+  </div>
+</section>
+
+<section class="content-grid">
+  <div class="panel compact-feed-panel">
+    <div class="panel-heading">
+      <h3>Recent Alerts</h3>
+      <span>Color-coded severity</span>
+    </div>
+    <div id="alerts-panel" class="scroll-panel"></div>
+  </div>
+  <div class="panel compact-feed-panel">
+    <div class="panel-heading">
+      <h3>Recent Logs</h3>
+      <span>Normalized JSON feed</span>
+    </div>
+    <div id="logs-panel" class="scroll-panel"></div>
+  </div>
+</section>
+
+<section class="dashboard-bottom-grid">
+  <div class="panel">
+    <div class="panel-heading">
+      <h3>Pipeline Status</h3>
+      <span>Background collector</span>
+    </div>
+    <div class="status-list">
+      <div class="status-row"><span>Collection</span><strong>Running</strong></div>
+      <div class="status-row"><span>Storage</span><strong>SQLite</strong></div>
+      <div class="status-row"><span>Refresh Mode</span><strong>Snapshot API</strong></div>
+    </div>
+  </div>
+  <div class="panel">
+    <div class="panel-heading">
+      <h3>Alert Summary</h3>
+      <span>Severity totals</span>
+    </div>
+    <div class="status-list">
+      <div class="status-row"><span>LOW</span><strong id="summary-low">0</strong></div>
+      <div class="status-row"><span>MEDIUM</span><strong id="summary-medium">0</strong></div>
+      <div class="status-row"><span>HIGH</span><strong id="summary-high">0</strong></div>
+    </div>
+  </div>
+  <div class="panel">
+    <div class="panel-heading">
+      <h3>Operator Notes</h3>
+      <span>Quick context</span>
+    </div>
+    <div class="about-list">
+      <p>Dashboard updates automatically from the latest monitoring snapshot.</p>
+      <p>Use the Logs page for detailed event filtering and the Alerts page for severity-focused review.</p>
+      <p>Use Settings to adjust thresholds when testing different alert conditions.</p>
+    </div>
+  </div>
+</section>
+{% endblock %}

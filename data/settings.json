@@ -1,0 +1,9 @@
+{
+  "cpu_medium_threshold": 60,
+  "cpu_high_threshold": 80,
+  "memory_medium_threshold": 70,
+  "memory_high_threshold": 85,
+  "memory_spike_delta": 15,
+  "failed_login_threshold": 3,
+  "failed_login_window_seconds": 300
+}

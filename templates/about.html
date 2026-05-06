@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}About | SentinelOps{% endblock %}
+{% block page_id %}about{% endblock %}
+{% block content %}
+<section class="page-header">
+  <div>
+    <h2>About SentinelOps</h2>
+    <p class="subtitle">SentinelOps is a security monitoring platform designed to help users observe system activity, review alerts, and track operational health from one interface.</p>
+  </div>
+</section>
+
+<section class="content-grid">
+  <div class="panel">
+    <div class="panel-heading">
+      <h3>Purpose</h3>
+      <span>High-level summary</span>
+    </div>
+    <div class="about-list">
+      <p>Provides a centralized view of monitoring information through a web dashboard.</p>
+      <p>Helps users observe platform activity, review alerts, and check current system status.</p>
+      <p>Organizes monitoring data into clear pages for dashboards, logs, alerts, analytics, and settings.</p>
+    </div>
+  </div>
+  <div class="panel">
+    <div class="panel-heading">
+      <h3>Main Features</h3>
+      <span>Visible capabilities</span>
+    </div>
+    <div class="status-list">
+      <div class="status-row"><span>Dashboard</span><strong>Live monitoring view</strong></div>
+      <div class="status-row"><span>Logs</span><strong>Event browsing</strong></div>
+      <div class="status-row"><span>Alerts</span><strong>Severity-based review</strong></div>
+      <div class="status-row"><span>Analytics</span><strong>Trend visualization</strong></div>
+      <div class="status-row"><span>Settings</span><strong>Platform configuration</strong></div>
+    </div>
+  </div>
+</section>
+
+<section class="content-grid">
+  <div class="panel">
+    <div class="panel-heading">
+      <h3>User Experience</h3>
+      <span>Navigation overview</span>
+    </div>
+    <div class="about-list">
+      <p>The interface is organized into separate pages so users can move quickly between monitoring, investigation, analytics, and configuration tasks.</p>
+      <p>Navigation is kept consistent across pages to support a simple, professional workflow.</p>
+    </div>
+  </div>
+  <div class="panel">
+    <div class="panel-heading">
+      <h3>Access</h3>
+      <span>Usage model</span>
+    </div>
+    <div class="about-list">
+      <p>Access to operational pages is controlled through application login.</p>
+      <p>Public-facing information is limited to general platform description only.</p>
+      <p>Detailed monitoring views are available only after sign-in.</p>
+    </div>
+  </div>
+</section>
+{% endblock %}

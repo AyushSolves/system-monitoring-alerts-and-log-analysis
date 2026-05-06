@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | SentinelOps</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body data-page="login" class="login-body">
+  <div class="login-shell">
+    <div class="login-grid">
+      <section class="login-hero">
+        <p class="eyebrow">Unified Architecture</p>
+      <h1>SentinelOps</h1>
+        <p class="subtitle">A modern student SIEM for monitoring logs, metrics, alerts, and analytics in one cybersecurity dashboard.</p>
+        <div class="hero-pills">
+          <span>Live Metrics</span>
+          <span>Threat Detection</span>
+          <span>Alert Engine</span>
+        </div>
+      </section>
+
+      <section class="login-card">
+        <p class="login-kicker">Secure Access</p>
+        <h2>Sign In</h2>
+        <p class="helper-text">Use the demo account to open the platform.</p>
+        <form method="post" class="settings-form login-form">
+          <label>Username
+            <input type="text" name="username" placeholder="admin" required>
+          </label>
+          <label>Password
+            <input type="password" name="password" placeholder="admin123" required>
+          </label>
+          <button type="submit" class="primary-btn">Enter Dashboard</button>
+        </form>
+        {% if error %}
+        <div class="alert-item severity-high compact">{{ error }}</div>
+        {% endif %}
+        <div class="login-meta">
+          <p class="helper-text">Demo credentials: <strong>admin</strong> / <strong>admin123</strong></p>
+          <a href="{{ url_for('about_page') }}" class="text-link">About this project</a>
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,92 @@
+[
+  {
+    "timestamp": "2026-04-13T10:58:00.421576",
+    "severity": "HIGH",
+    "message": "Multiple failed login attempts detected (3 in the last 5 minutes)."
+  },
+  {
+    "timestamp": "2026-04-13T10:58:00.421576",
+    "severity": "MEDIUM",
+    "message": "Keyword 'error' found in application log: Database connection error detected"
+  },
+  {
+    "timestamp": "2026-04-13T10:58:00.421576",
+    "severity": "HIGH",
+    "message": "Keyword 'denied' found in application log: Unauthorized API access denied for IP 192.168.1.50"
+  },
+  {
+    "timestamp": "2026-04-13T11:06:13.089605",
+    "severity": "HIGH",
+    "message": "Multiple failed login attempts detected (3 in the last 5 minutes)."
+  },
+  {
+    "timestamp": "2026-04-13T11:06:13.089605",
+    "severity": "MEDIUM",
+    "message": "Keyword 'error' found in application log: Database connection error detected"
+  },
+  {
+    "timestamp": "2026-04-13T11:06:13.089605",
+    "severity": "HIGH",
+    "message": "Keyword 'denied' found in application log: Unauthorized API access denied for IP 192.168.1.50"
+  },
+  {
+    "timestamp": "2026-04-13T12:01:48.488904",
+    "severity": "HIGH",
+    "message": "Multiple failed login attempts detected (3 within the last 300 seconds)."
+  },
+  {
+    "timestamp": "2026-04-13T12:01:48.488904",
+    "severity": "MEDIUM",
+    "message": "Keyword 'error' found in application log: Database connection error detected"
+  },
+  {
+    "timestamp": "2026-04-13T12:01:48.488904",
+    "severity": "HIGH",
+    "message": "Keyword 'denied' found in application log: Unauthorized API access denied for IP 192.168.1.50"
+  },
+  {
+    "timestamp": "2026-04-27T05:42:31.970424",
+    "severity": "HIGH",
+    "message": "Multiple failed login attempts detected (3 within the last 300 seconds)."
+  },
+  {
+    "timestamp": "2026-04-27T05:42:31.970424",
+    "severity": "MEDIUM",
+    "message": "Keyword 'error' found in application log: Database connection error detected"
+  },
+  {
+    "timestamp": "2026-04-27T05:42:31.970424",
+    "severity": "HIGH",
+    "message": "Keyword 'denied' found in application log: Unauthorized API access denied for IP 192.168.1.50"
+  },
+  {
+    "timestamp": "2026-04-27T05:43:12.503730",
+    "severity": "HIGH",
+    "message": "Multiple failed login attempts detected (3 within the last 300 seconds)."
+  },
+  {
+    "timestamp": "2026-04-27T05:43:46.174424",
+    "severity": "HIGH",
+    "message": "Multiple failed login attempts detected (3 within the last 300 seconds)."
+  },
+  {
+    "timestamp": "2026-04-27T05:44:16.852926",
+    "severity": "HIGH",
+    "message": "Multiple failed login attempts detected (3 within the last 300 seconds)."
+  },
+  {
+    "timestamp": "2026-04-27T05:44:46.853659",
+    "severity": "HIGH",
+    "message": "Multiple failed login attempts detected (3 within the last 300 seconds)."
+  },
+  {
+    "timestamp": "2026-04-27T05:45:44.846592",
+    "severity": "HIGH",
+    "message": "Multiple failed login attempts detected (3 within the last 300 seconds)."
+  },
+  {
+    "timestamp": "2026-04-27T05:46:15.537692",
+    "severity": "HIGH",
+    "message": "Multiple failed login attempts detected (3 within the last 300 seconds)."
+  }
+]
